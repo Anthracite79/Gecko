@@ -4,7 +4,7 @@
 <p align="center"><b>A free, self-healing wall-tablet kiosk for Home Assistant.</b></p>
 <p align="center">Free · Open source (MIT) · Android</p>
 
-Gecko is a tiny Android app that turns a cheap tablet into a permanent Home Assistant wall panel. It sticks to the wall and keeps going: full-screen dashboard, screensaver, wake word, and a local API so Home Assistant can control the screen. It is about 45 KB, with no Google Play services and no third-party libraries.
+Gecko is a tiny Android app that turns a cheap tablet into a permanent Home Assistant wall panel. It sticks to the wall and keeps going: full-screen dashboard, screensaver, wake word, and a local API so Home Assistant can control the screen. No Google Play services; the only library is ONNX Runtime, for the on-device wake word.
 
 ## Who it's for
 
